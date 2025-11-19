@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main{
+    background-color:  rgb(0, 0, 0);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 300px;
+    width: 500px;
+    background-color: black;
+    border-radius: 15px;
+    padding: 40px 20px;
+     box-shadow: 0 0 40px rgba(255, 255, 255, 0.4);
+}
+
+.inner{
+    height: 7%;
+    width: 100%;
+    background-color: rgb(43, 42, 42);
+    border-radius: 15px;
+    
+    
+}
+
+.bottom{
+    display: flex;
+    margin-top: 80px;
+    justify-content: space-between;
+}
+
+h2{
+    color: white;
+    font-size: 50px;
+    padding-left: 10px;
+}
+
+button{
+    padding: 9px 15px;
+    font-size: 20px;
+    background-color: rgb(20, 247, 20);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+   
+}
+
+.progress{
+    height: 100%;
+    width: 0%;
+    background-color: white;
+    border-radius: 15px;
+    
+}
+
+button:hover{
+    cursor: pointer;
+}
+button:active{
+    scale: 0.95;
+    cursor: pointer;
+}
